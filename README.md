@@ -8,17 +8,17 @@ Social media platforms generate enormous amounts of metadata alongside every pos
 The objective is to build a data-driven pipeline that preprocesses tweet metadata, extracts meaningful features, trains machine learning models and evaluates their performance in understanding behavioral patterns.
 
 ## Features
-* **Tweet metadata analysis
-* **Data preprocessing and cleaning
-* **Feature engineering
-* **Machine Learning model training
-* **Model evaluation and performance metrics
-* **Data visualization
-* **Behavioral pattern analysis
+* Tweet metadata analysis
+* Data preprocessing and cleaning
+* Feature engineering
+* Machine Learning model training
+* Model evaluation and performance metrics
+* Data visualization
+* Behavioral pattern analysis
 ## Tech Stack
-* **Python
-* **Pandas
-* **NumPy
-* **Scikit-learn
-* **Matplotlib
-* **Jupyter Notebook
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* Jupyter Notebook
